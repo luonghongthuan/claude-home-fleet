@@ -1,0 +1,4 @@
+node_modules/
+fleet.config.local.json
+.claude-handoff.md
+.DS_Store

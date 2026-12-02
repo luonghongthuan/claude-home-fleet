@@ -1,0 +1,12 @@
+{
+  "theme": "dark-ansi",
+  "env": {
+    "CLAUDE_CODE_GIT_BASH_PATH": "C:\\Program Files\\Git\\bin\\bash.exe",
+    "BASH_DEFAULT_TIMEOUT_MS": "300000"
+  },
+  "permissions": {
+    "deny": [
+      "Read(C:\\Users\\*\\.ssh\\**)"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "sync": {
+    "backend": "git",
+    "drive": { "rcloneRemote": "" }
+  },
+  "memory": {
+    "enabled": true,
+    "backend": "git",
+    "dir": "~/claude-memory",
+    "drive": { "rcloneRemote": "" },
+    "projects": {
+      "my-app": {
+        "laptop": ["-Users-you-code-my-app"],
+        "linuxbox": ["-home-you-code-my-app"],
+        "winbox": ["C--code-my-app"]
+      }
+    }
+  },
+  "hosts": {
+    "laptop": { "ssh": "laptop", "os": "mac", "fleetDir": "/Users/you/claude-home-fleet" },
+    "linuxbox": { "ssh": "linuxbox", "os": "linux", "fleetDir": "/home/you/claude-home-fleet" },
+    "winbox": { "ssh": "winbox", "os": "windows", "fleetDir": "C:/Users/you/claude-home-fleet" }
+  },
+  "repos": {
+    "my-app": {
+      "laptop": "~/code/my-app",
+      "linuxbox": "~/code/my-app",
+      "winbox": "C:/code/my-app"
+    }
+  },
+  "repoSetup": {
+    "my-app": "npm ci"
+  },
+  "delegate": {
+    "claudeArgs": [
+      "--permission-mode", "acceptEdits",
+      "--allowedTools", "Bash(git status*),Bash(git diff*),Bash(git add *),Bash(git commit *),Bash(npm test*),Bash(npm run *)",
+      "--max-turns", "60"
+    ]
+  }
+}
