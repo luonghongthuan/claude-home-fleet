@@ -8,6 +8,8 @@ One Claude Code setup for every machine at home (macOS, Linux, Windows), and a s
 
 Walkthrough (Vietnamese and English): https://luonghongthuan.com/en/blog/claude-code-home-fleet-sync-delegate/
 
+Full video: [English](https://youtu.be/c_I0IV4cckU) · [Tiếng Việt](https://youtu.be/sXraHBSch78)
+
 2-minute video: [English](https://youtu.be/7RmABLxDem8) · [Tiếng Việt](https://youtu.be/belSg1dK9LM) · Shorts: [EN](https://youtu.be/0Aw3uWZ6mCs) · [VI](https://youtu.be/b0yHDXE59Tk)
 
 ## Layout
